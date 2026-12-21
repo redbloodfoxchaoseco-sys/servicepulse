@@ -13,7 +13,7 @@
     "test": "node ../scripts/sync-web.js && electron ."
   },
   "dependencies": {
-    "systeminformation": "^5.23.0"
+    "systeminformation": "^6.0.3"
   },
   "devDependencies": {
     "electron": "^45.3.2",
